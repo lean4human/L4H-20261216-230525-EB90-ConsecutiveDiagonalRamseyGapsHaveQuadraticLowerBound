@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-230525-EB90-ConsecutiveDiagonalRamseyGapsHaveQuadraticLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "849a65e1c9059c8e6d01b55216a046507d4ea141c6144e57d99e444a373f5416",
+      "source": {
+        "revision": "3fa938c17970fe467b1674aa3effdb5f0d64ee65",
+        "path": "README.md",
+        "sha256": "1a857d93cf5f82988da5c88b5af5f482c615d16cc88965d98c17fc820d9705f5",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 812, second question in the problem statement, asking for a quadratic lower bound on the difference between consecutive diagonal Ramsey numbers. The entry cites Er91, volume 1, pp. 397–406.",
+        "prior_credit": "Erdős Problems attributes the question to Paul Erdős. Burr, Erdős, Faudree and Schelp give a linear lower bound for the consecutive difference. Problem 812 also records a nearly quadratic lower bound for the two-step difference using Kim's triangle Ramsey lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real constant $c>0$ and a positive integer $n_0$ such that the following inequality holds for every integer $n\\ge n_0$?\n$$\nR(n+1)-R(n)\\ge c n^2\n$$\n\nBurr, Erdős, Faudree and Schelp give a linear lower bound for the consecutive difference. With the indexing used here, the bound recorded in Problem 812 is $R(n+1)-R(n)\\ge 4n-8$ for $n\\ge 2$.\n\nErdős Problems 812 records the lower bound $R(n+2)-R(n)\\gg n^{2-o(1)}$ from the triangle Ramsey lower bound discussed in Problem 165. This comparison spans two increments. In particular, for each fixed $\\varepsilon>0$ there is a positive constant depending on $\\varepsilon$ such that the two-step difference is at least that constant times $n^{2-\\varepsilon}$ for all sufficiently large $n$.",
+          "title": "Does the gap between consecutive diagonal Ramsey numbers have a quadratic lower bound?",
+          "value": "The formal statement fixes a quadratic lower bound on every sufficiently large consecutive increase. Its quantifiers make the common constant and the one-step comparison explicit."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$ 和正整数 $n_0$，使下式对每个整数 $n\\ge n_0$ 都成立？\n$$\nR(n+1)-R(n)\\ge c n^2\n$$\n\n伯尔、埃尔德什、福德里和谢尔普给出了相邻差值的线性下界。按此处的下标记法，第 812 题记载的下界是对所有 $n\\ge 2$，有 $R(n+1)-R(n)\\ge 4n-8$。\n\n埃尔德什问题 812 引用第 165 题中的三角形拉姆齐数下界，得到 $R(n+2)-R(n)\\gg n^{2-o(1)}$。这里比较的是相隔两步的项。具体而言，对任意固定的 $\\varepsilon>0$，存在依赖于 $\\varepsilon$ 的正常数，使两步差值对所有充分大的 $n$ 都至少为该常数乘以 $n^{2-\\varepsilon}$。",
+          "title": "相邻对角拉姆齐数之差是否有二次下界？",
+          "value": "形式化命题要求每个充分大的下标处，相邻两项的差都达到二次下界，并明确指出下界使用同一个常数、只比较相邻两项。"
+        }
+      }
+    }
+  }
 }
